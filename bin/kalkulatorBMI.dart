@@ -1,5 +1,6 @@
-import 'package:kalkulator/kalkulator.dart' as kalkulator;
-
-void main(List<String> arguments) {
-  print('Hello world: ${kalkulator.calculate()}!');
+void validasiInput(double tinggiCm, double beratKg) {
+  if (tinggiCm <= 0 || beratKg <= 0) {
+    throw Exception("Tinggi dan berat harus lebih dari 0");
+  }
 }
+
